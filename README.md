@@ -1,16 +1,72 @@
-## Hi there 👋
+# 👋 Sannia Shumile
 
-<!--
-**sanniashumile/SanniaShumile** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year B.S. Artificial Intelligence student at NUML, Islamabad, with a background in machine learning and computer vision, and hands-on experience building AI-powered workflow automation for real business use cases.
 
-Here are some ideas to get you started:
+🎓 BS Artificial Intelligence, NUML Islamabad. Expected graduation: Jan 2027
+📧 sanniashumile@gmail.com
+📷 [@sannia__shumile](https://instagram.com/sannia__shumile)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 About
+
+I work across two connected areas of AI: building and training models (deep learning, computer vision), and designing automated systems that put AI into practical use (customer segmentation, workflow automation, business reporting). My focus is on delivering solutions that are both technically sound and genuinely useful.
+
+## 🛠️ Skills
+
+### 🤖 AI & Machine Learning
+Machine Learning, Deep Learning, ANN, CNN, Model Training & Evaluation
+
+### 👁️ Computer Vision
+Image Processing, RAW Image Handling, Denoising & Enhancement, Image Classification, Object Detection (YOLO, SSD), Semantic Segmentation, Facial Recognition, Image Preprocessing & Augmentation
+
+### 💻 Programming & Frameworks
+Python (Advanced), C++ (Basic), TensorFlow, PyTorch, Keras, Scikit-learn, Pandas, NumPy, FastAPI, Android Studio
+
+### ⚙️ Automation & Integration
+n8n, Zapier, Make.com, Airtable, Shopify API, Webhooks, AI Powered Process Automation (Groq, OpenAI), Gmail and Discord Integrations
+
+## 🚀 Projects
+
+### 🛍️ Shopify AI Customer & Order Intelligence System (2026)
+An end-to-end automated customer intelligence pipeline connecting Shopify, Airtable, and AI models via Make.com and Zapier.
+- AI-driven customer segmentation (VIP / Returning / New / High-Risk) with automated lifecycle emails via Groq AI and Gmail
+- Abandoned cart recovery automation with conditional purchase-check logic
+- Automated weekly business reports covering revenue, segmentation, and cart recovery performance
+- Built-in error handling with Discord notifications so no workflow fails silently
+
+### 🐙 GitHub AI Issue Management System
+An AI-powered issue management system that automatically captures, classifies, prioritizes, routes, and tracks GitHub issues.
+- Connected GitHub, Zapier, Make.com, Airtable, Slack, and Notion into a single automated pipeline
+- AI classification of issue category and priority using Groq/OpenAI
+- Slack notifications for Critical issues and Notion task creation for High priority issues
+- Automated weekly reporting with error handling throughout
+
+### 📋 AI Insurance Claim Processing System
+A backend automation system covering the complete insurance claim lifecycle, tested entirely through Postman with no frontend.
+- Claim submission, OCR-based document processing (OCR.Space), and AI-driven claim review using Groq AI
+- Automated claim status management (Under Review, Approved, Rejected, Closed, etc.) with stakeholder notifications
+- Scheduled follow-up reminders and weekly analytics reporting
+- Built using Make.com, n8n, Airtable, Google Drive, Gmail, and Slack/Discord
+
+### 🤝 AI Client Acquisition & Onboarding System
+A backend client lifecycle management system, tested through Postman, covering lead intake through to won/lost outcomes.
+- AI-powered lead analysis, proposal generation, and reply classification (Interested, Negotiating, Rejected, Ready to Proceed)
+- Automated follow-up sequencing with cold lead detection after repeated no-response
+- Google Calendar meeting scheduling and automated weekly management reporting
+- Built using Postman, Airtable, Google Drive, Gmail, Google Calendar, and an AI model
+
+### 🌒 Learning to See in Dark, CNN-based (2025)
+Python, PyTorch, RAW Image Processing
+- Worked with RAW image processing and CNN-based enhancement models
+- Applied denoising, histogram equalization, white balance, and demosaicing
+- Implemented deep learning model training using PyTorch
+
+## 🎯 Core Competencies
+
+Problem Solving, Analytical Thinking, Team Collaboration, Adaptability in Fast-Paced Environments, Quick Learner
+
+## 🎓 Education
+
+BS Artificial Intelligence, National University of Modern Languages (NUML), Islamabad, Pakistan
+Final Year (7th Semester). Expected Graduation: Jan 2027
