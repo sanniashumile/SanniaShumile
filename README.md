@@ -21,12 +21,20 @@ Machine Learning, Deep Learning, ANN, CNN, Model Training & Evaluation
 Image Processing, RAW Image Handling, Denoising & Enhancement, Image Classification, Object Detection (YOLO, SSD), Semantic Segmentation, Facial Recognition, Image Preprocessing & Augmentation
 
 ### 💻 Programming & Frameworks
-Python (Advanced), C++ (Basic), TensorFlow, PyTorch, Keras, Scikit-learn, Pandas, NumPy, FastAPI, Android Studio
+Python (Advanced), C++ (Basic), Kotlin, TensorFlow, TensorFlow Lite, PyTorch, Keras, Scikit-learn, Pandas, NumPy, FastAPI, Android Studio, Jetpack Compose
 
 ### ⚙️ Automation & Integration
 n8n, Zapier, Make.com, Airtable, Shopify API, Webhooks, AI Powered Process Automation (Groq, OpenAI), Gmail and Discord Integrations
 
 ## 🚀 Projects
+
+### 🩺 [DermAI](https://github.com/sanniashumile/SkinAI) — On-Device Skin Analysis App (2026)
+Kotlin, Jetpack Compose, TensorFlow Lite / LiteRT, Android
+- Android app running three independently trained CNN models on-device for mole/lesion screening, general skin condition classification, and cosmetic skin analysis — no cloud dependency required for inference
+- Implemented Fitzpatrick skin type estimation directly from photo color data using the dermatology-standard ITA° (Individual Typology Angle) formula
+- Built a structured AI-recommendation system (symptoms, precautions, care tips, urgency level) mapped across 35+ skin condition classes
+- Full bilingual UI (English/Urdu) with runtime language switching, light/dark theming, and PDF report export for clinical sharing
+- Designed and shipped entirely in Kotlin + Jetpack Compose with Material 3
 
 ### 🛍️ Shopify AI Customer & Order Intelligence System (2026)
 An end-to-end automated customer intelligence pipeline connecting Shopify, Airtable, and AI models via Make.com and Zapier.
