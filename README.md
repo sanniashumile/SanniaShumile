@@ -41,7 +41,7 @@ An AI-powered warehouse management automation system built entirely in Make.com,
 - 7 automated workflows covering inventory intake, stock monitoring, AI-driven inventory analysis, purchase request automation, supplier notifications, scheduled audits, and analytics reporting
 - AI-driven demand forecasting and reorder prioritization using Groq/Gemini AI
 - Built using Postman, Make.com, Airtable, Google Sheets, Google Drive, Gmail, and Slack/Discord
-- 
+
 ### 🛍️ Shopify AI Customer & Order Intelligence System (2026)
 An end-to-end automated customer intelligence pipeline connecting Shopify, Airtable, and AI models via Make.com and Zapier.
 - AI-driven customer segmentation (VIP / Returning / New / High-Risk) with automated lifecycle emails via Groq AI and Gmail
@@ -56,7 +56,7 @@ An AI-powered issue management system that automatically captures, classifies, p
 - Slack notifications for Critical issues and Notion task creation for High priority issues
 - Automated weekly reporting with error handling throughout
 
-### 📋 AI Insurance Claim Processing System
+### 📋 [AI Insurance Claim Processing System](https://github.com/sanniashumile/ai-insurance-claim-processing) (2026)
 A backend automation system covering the complete insurance claim lifecycle, tested entirely through Postman with no frontend.
 - Claim submission, OCR-based document processing (OCR.Space), and AI-driven claim review using Groq AI
 - Automated claim status management (Under Review, Approved, Rejected, Closed, etc.) with stakeholder notifications
