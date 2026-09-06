@@ -36,6 +36,12 @@ Kotlin, Jetpack Compose, TensorFlow Lite / LiteRT, Android
 - Full bilingual UI (English/Urdu) with runtime language switching, light/dark theming, and PDF report export for clinical sharing
 - Designed and shipped entirely in Kotlin + Jetpack Compose with Material 3
 
+### 📦 [AI Warehouse Management System](https://github.com/sanniashumile/ai-warehouse-management-system) (2026)
+An AI-powered warehouse management automation system built entirely in Make.com, tested through Postman with no frontend.
+- 7 automated workflows covering inventory intake, stock monitoring, AI-driven inventory analysis, purchase request automation, supplier notifications, scheduled audits, and analytics reporting
+- AI-driven demand forecasting and reorder prioritization using Groq/Gemini AI
+- Built using Postman, Make.com, Airtable, Google Sheets, Google Drive, Gmail, and Slack/Discord
+- 
 ### 🛍️ Shopify AI Customer & Order Intelligence System (2026)
 An end-to-end automated customer intelligence pipeline connecting Shopify, Airtable, and AI models via Make.com and Zapier.
 - AI-driven customer segmentation (VIP / Returning / New / High-Risk) with automated lifecycle emails via Groq AI and Gmail
