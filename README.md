@@ -70,11 +70,10 @@ A backend client lifecycle management system, tested through Postman, covering l
 • Google Calendar meeting scheduling and automated weekly management reporting
 • Built using Postman, Airtable, Google Drive, Gmail, Google Calendar, and an AI model
 
-### 🌒 Learning to See in Dark, CNN based (2025)
-Python, PyTorch, RAW Image Processing
-• Worked with RAW image processing and CNN based enhancement models
-• Applied denoising, histogram equalization, white balance, and demosaicing
-• Implemented deep learning model training using PyTorch
+### 🌒 [Learning to See in the Dark: PyTorch Reimplementation](https://github.com/SpunkySam-cyber/Low-light-image-enhancement-using-Unet-architecture) (2025)
+Reimplementation of the CVPR 2018 SID paper: a U-Net that turns extremely low-light RAW sensor images into well-exposed images.
+- RAW preprocessing with black-level correction, normalization, and Bayer-pattern packing into 4 channels
+- U-Net encoder-decoder with skip connections and sub-pixel output, evaluated on the Sony SID dataset using PSNR and SSIM against long-exposure references
 
 ## 🎯 Core Competencies
 
